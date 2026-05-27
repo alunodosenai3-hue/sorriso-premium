@@ -1,0 +1,6 @@
+{
+  "name": "Sorriso Premium",
+  "description": "Landing page ultra-persuasiva e moderna de odontologia estética e implantes de alta precisão. Tecnologia guiada 3D, sedação consciente e agilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
